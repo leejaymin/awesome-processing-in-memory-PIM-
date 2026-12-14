@@ -14,7 +14,7 @@ A list of awesome processing-in-memory research papers and projects for data-flo
   - [Contribute](#contribute)
 
 ## Open Source Projects
-- 
+- [Weights-As-Compute: Open research testbed for MoE expert paging and JEDEC-calibrated DRAM/PIM simulation](https://github.com/adetion/Weights-As-Compute)
 
 ## Papers
 
